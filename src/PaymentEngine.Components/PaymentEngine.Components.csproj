@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\PaymentEngine.Domain\PaymentEngine.Domain.csproj" />
+    <ProjectReference Include="..\PaymentEngine.Abstractions\PaymentEngine.Abstractions.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+  </PropertyGroup>
+
+</Project>

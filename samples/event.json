@@ -1,0 +1,11 @@
+{
+  "EventId": "EVT-2025-0001",
+  "StartDate": "2025-01-10",
+  "EndDate": "2025-02-14",
+  "Data": {
+    "SupportLevel": "L3",
+    "FacilityType": "Residential",
+    "MunicipalityCode": "JLM",
+    "ThirdPartyCode": "TP-01"
+  }
+}
