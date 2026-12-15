@@ -3,7 +3,7 @@
 # מנוע חישוב תשלומים — מסמך תכנון
 
 ## 1. פערים, סיכונים ושאלות פתוחות
-<table dir="rtl" align="right" style="direction:rtl;text-align:right;width:100%">
+<table dir="rtl" style="direction:rtl;text-align:right;width:100%">
 <thead><tr><th align="right" style="text-align:right;direction:rtl">#</th><th align="right" style="text-align:right;direction:rtl">נושא</th><th align="right" style="text-align:right;direction:rtl">שאלה / סיכון</th><th align="right" style="text-align:right;direction:rtl">ההנחה בשלד</th></tr></thead>
 <tbody>
 <tr><td align="right" style="text-align:right;direction:rtl">1</td><td align="right" style="text-align:right;direction:rtl">סתירה בשכבות</td><td align="right" style="text-align:right;direction:rtl">שכבה 2 "עצמאית", אך <code>ThirdPartyCap</code> מחושב מהיתרה אחרי <code>MunicipalityOffset</code>. סדר שרירותי או מקבילי ייתן סכום שגוי.</td><td align="right" style="text-align:right;direction:rtl"><code>Layer</code> + <code>DependsOn</code> מפורש, נבדק בעליית המערכת.</td></tr>
@@ -43,7 +43,7 @@ flowchart LR
 
 ## 3. חלופה מרכזית ואומדן
 
-<table dir="rtl" align="right" style="direction:rtl;text-align:right;width:100%">
+<table dir="rtl" style="direction:rtl;text-align:right;width:100%">
 <thead><tr><th align="right" style="text-align:right;direction:rtl">קריטריון</th><th align="right" style="text-align:right;direction:rtl">A: שכבות קבועות</th><th align="right" style="text-align:right;direction:rtl">B: שכבה + <code>DependsOn</code> (נבחר)</th><th align="right" style="text-align:right;direction:rtl">C: גרף תלויות</th></tr></thead>
 <tbody>
 <tr><td align="right" style="text-align:right;direction:rtl">מטפל ב-ThirdPartyCap ← MunicipalityOffset</td><td align="right" style="text-align:right;direction:rtl">לא (סדר סמוי או נוסחה משוכפלת)</td><td align="right" style="text-align:right;direction:rtl">כן, מפורש ונבדק</td><td align="right" style="text-align:right;direction:rtl">כן</td></tr>
@@ -53,7 +53,7 @@ flowchart LR
 
 **החלטה: B.** שומרת על השפה העסקית והופכת את הסתירה היחידה למפורשת ונבדקת. מעבר ל-C בעתיד: הסרת `Layer` בלבד.
 
-<table dir="rtl" align="right" style="direction:rtl;text-align:right;width:100%">
+<table dir="rtl" style="direction:rtl;text-align:right;width:100%">
 <thead><tr><th align="right" style="text-align:right;direction:rtl">אומדן, 3 מפתחים (שבועות-אדם)</th><th align="right" style="text-align:right;direction:rtl">ללא AI</th><th align="right" style="text-align:right;direction:rtl">עם כלי AI</th></tr></thead>
 <tbody>
 <tr><td align="right" style="text-align:right;direction:rtl">חוזים, ליבת המנוע, registry, מודל שגיאות</td><td align="right" style="text-align:right;direction:rtl">2</td><td align="right" style="text-align:right;direction:rtl">1.5</td></tr>
